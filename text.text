@@ -1,0 +1,15 @@
+revisão aula
+local storage
+
+localStorage.setIgem(
+    "nome",
+    "carlos"
+)
+localStorage.getitem(
+    "nome"
+)
+localStorage.removeItem
+
+
+localStorage
+nome,tipo(entrada, saída),horario, foto.
